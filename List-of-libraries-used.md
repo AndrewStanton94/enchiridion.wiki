@@ -21,3 +21,5 @@ Looks like it can set other values beyond the above
 ## Vanilla
 http://youmightnotneedjquery.com/
 
+# DOM
+http://blog.garstasio.com/you-dont-need-jquery/dom-manipulation
