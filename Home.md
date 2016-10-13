@@ -1,6 +1,6 @@
 Welcome to the enchiridion wiki!
 
 This will contain all project documentation.
-* [Transclusion Model]()
-* [Build tools]()
-* [List of libraries used]()
+* [Transclusion Model](https://github.com/AndrewStanton94/enchiridion/wiki/Transclusion-Model)
+* [Build Tools](https://github.com/AndrewStanton94/enchiridion/wiki/Build-Tools)
+* [List of libraries used](https://github.com/AndrewStanton94/enchiridion/wiki/List-of-libraries-used)
