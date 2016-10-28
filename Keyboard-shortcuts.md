@@ -1,7 +1,7 @@
-<Enter>   Create paragraph
+`<Enter>`   Create paragraph
 
-<C-Enter>
+`<C-Enter>`
 
-<S-Enter> Transclusion
+`<S-Enter>` Transclusion
 
-<A-Enter> **TODO** Parallel region
+`<A-Enter>` **TODO** Parallel region
