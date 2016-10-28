@@ -7,19 +7,26 @@ The links will return either a nested transclusion list or content.
 ## Type
 ### standard
 This will contain content created by an author of the document.
+
 Represented by the `p` tag.
+
 Leaf node
 
 ### transclusion
 Quoting data from other sources.
+
 Represented by the `blockquote` tag.
 
 ### parallel **Partial**
 For streams that can be read in parallel.
-Need to handle nesting.
-Child elems need more flexbox styling.
 
-    section #nonLinear
+Need to handle nesting.
+
+*Child elems need more flexbox styling.*
+
+Represented by
+
+    section #parallel
         section
 
 # Inline components
