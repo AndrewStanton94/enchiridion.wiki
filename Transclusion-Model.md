@@ -3,7 +3,7 @@ My equivalent of the Edit Decision List (EDL) will be implemented with json. Thi
 
 The links will return either a nested transclusion list or content.
 
-# Components
+# Block Components
 ## Type
 ### standard
 This will contain content created by an author of the document.
@@ -22,7 +22,10 @@ Child elems need more flexbox styling.
     section #nonLinear
         section
 
-## Data
+# Inline components
+Would this be useful?
+
+# Data
 Handle a string.
 
 Need to handle multiple options
