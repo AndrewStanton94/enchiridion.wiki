@@ -55,6 +55,9 @@ Use this to fetch a structure in one go.
 To avoid breaking for others, make the current fragment a link to two new fragments that contain the content.  
 The person splitting can then remove any unneeded parts from their document.
 
+**Set fragment accessibility**
+Private | Public | List of people / groups
+
 ###Schema
 **Create Schema**  
 Schema -> Schema ID
@@ -66,10 +69,14 @@ Schema ID -> Schema
 Search term | Regex? -> List of matches [{fragmentID: [matches]}]
 
 ###Author
-**Add an author**
+**Add an author**  
 
 **Get author info**  
-AuthorID -> Author info (Includes list of fragments)
+AuthorID -> Author info (Includes list of composite fragments)
 
-**Get author of fragment**
+**Get author fragments**  
+Paginated list of all fragments  
+Support filters?
+
+**Get author of fragment**  
 FragmentID -> Author info (Includes the ID, avoids a second look up)
