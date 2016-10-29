@@ -11,7 +11,7 @@ The server that will store the users data.
 * `OPTIONS` Valid choices
 
 There are other potential things here: <https://annevankesteren.nl/2007/10/http-methods>  
-There is a list of approved methods baked into node <https://github.com/nodejs/node/blob/master/deps/http_parser/http_parser.h> These are the only accepted options.
+There is a list of approved methods baked into node <https://github.com/nodejs/node/blob/master/deps/http_parser/http_parser.h> These are the only accepted options. <http://expressjs.com/en/4x/api.html#app.METHOD>
 
 Specs <https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html>
 
@@ -31,7 +31,7 @@ Current content -> Fragment ID
 
 **Update a fragment**  
 Make changes to an existing fragment  
-All content | A diff -> Version number
+All content | A diff -> Version number | Error if changed from elsewhere
 
 **Delete a fragment**
 Accept unless it is referenced elsewhere  
@@ -64,3 +64,12 @@ Schema ID -> Schema
 
 **Search Schema**  
 Search term | Regex? -> List of matches [{fragmentID: [matches]}]
+
+###Author
+**Add an author**
+
+**Get author info**  
+AuthorID -> Author info (Includes list of fragments)
+
+**Get author of fragment**
+FragmentID -> Author info (Includes the ID, avoids a second look up)
