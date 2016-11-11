@@ -1,8 +1,8 @@
 #`/fragments`
 ## `POST`
 ###Request
-Send JSON
-Set header: `'Content-Type': 'application/json'`
+Send JSON  
+Set header: `'Content-Type': 'application/json'`  
 Information to be sent in an object. Key of `data`
 
 ###Response
