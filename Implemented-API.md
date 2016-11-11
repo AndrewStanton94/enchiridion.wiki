@@ -1,9 +1,11 @@
-#/upload
-## POST
+#`/fragments`
+## `POST`
+###Request
 Send JSON
 Set header: `'Content-Type': 'application/json'`
 Information to be sent in an object. Key of `data`
 
+###Response
 The server will respond with JSON:
     fragmentState: 'created',
     fragmentId: fName
