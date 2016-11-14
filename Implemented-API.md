@@ -6,7 +6,7 @@ Unless stated otherwise all data is JSON
 #`/fragments`
 ## `POST`
 ###Request
-    *body*: {
+    body: {
         data
     }
 
@@ -19,8 +19,8 @@ The elem with the data should have its id set to the uuid.
 
 ##`PUT`
 ###Request
-    *path*: fragment id
-    *body*: {
+    path: fragment id
+    body: {
         data
     }
 
@@ -30,13 +30,13 @@ The elem with the data should have its id set to the uuid.
 
 ##`GET`
 ###Request
-    *path*: fragment id
+    path: fragment id
 ###Response
     data
 
 ##`SEARCH`
 ###Request
-    *body*: {
+    body: {
         query
     }
 
