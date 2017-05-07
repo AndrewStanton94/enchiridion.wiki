@@ -1,11 +1,14 @@
 # Version control
 * Use diffs for more efficient updates
 * Users should be able to navigate through previous versions of fragments
-* 
+* Can fork but not merge
+* Commit messages for fragment or fragments
 
 # User accounts
 * Profile pages
 * User config page
+    * Personal keyboard shortcuts
+    * Mappings for dataType: plugin
 * Allow access control
     * Individuals | Groups | Global
     * Read | Edit
@@ -19,8 +22,14 @@
 # New dataTypes
 * Collection
 * Config
+    * User layout
+    * Currently open tabs
+    * Graphs
+        * Suitable formats
+        * Titles and captions
 * Group as an IANA vendor type
 * CSV with formula
+* Programming (A plugin? With code analysis a function can be retrieved)
 
 # Hardware considerations
 * VR | AR
@@ -44,10 +53,31 @@
 * Database Backups
 * Working with a cluster
 
+# API support
+* Github
+* BNF
+* MDN
+* Google
+    * Calendar
+    * Drive
+* Shopping
+* Allergies
+
+# Add-ons
+* Hemmingway App-esque
+* Sentiment analysis
+* Plagiarism
+* Spellchecking
+
 * Messenger System
-* API support
 * Default dataType
 * Custom default? Syntax based on markdown?
+* Syntax to create a document with a complex nested struture
 * Offline first with service workers
 * Stretchtext
 * Legion integration
+* Keyboard shortcuts
+    * Core
+    * Editing
+    * Per plugin
+    * Shortcut to a viewer that displays the current settings
