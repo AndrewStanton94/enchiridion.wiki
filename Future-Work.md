@@ -6,6 +6,16 @@
 
 # User accounts
 * Profile pages
+    * Posts that are the most:
+        * Recent
+        * Popular 
+        * Controversial
+        * Active
+    * Overlap
+        * Have both worked on (Creating or reviewing)
+        * In the same organisations
+        * Same themes, topics keywords (Stated interests && from own content)
+
 * User config page
     * Personal keyboard shortcuts
     * Mappings for dataType: plugin
