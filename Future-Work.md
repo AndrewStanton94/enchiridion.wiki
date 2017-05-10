@@ -18,6 +18,14 @@
 * Multiple Accounts
     * Can search them together
     * Clear which one is the author
+* Payments
+    * Payment to view certain Fragments
+    * Fixed charges and a tipping feature
+    * Edit and review processes?
+        * Invite individuals or organisations
+        * State the cost
+        * They can accept, review (suggest edits and comment) then submit and get paid.
+        * Checking grammar or academic issues
 
 # New dataTypes
 * Collection
