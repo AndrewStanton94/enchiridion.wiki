@@ -87,6 +87,7 @@
 * Plagiarism
 * Spellchecking
 
+# Misc
 * Messenger System
 * Default dataType
 * Custom default? Syntax based on markdown?
