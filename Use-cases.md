@@ -25,4 +25,16 @@ Info about
 Info needs to be human readable and be of use to computers
 
 # Media
-Video + multiple textual data
+* Video + multiple textual data
+
+# Shopping
+* Monitor current supplies
+* Cross reference products of interest with:
+    * Finance and fitness goals
+    * What recipes a user can make with this and existing purchases (and stuff on shopping list)
+
+# Coding
+* Any benefits to adding skulpt like stuff
+* If not making a full IDE: code should be recognized syntax highlighted
+* Attempt Literate Programming
+* Link to documentation tools
