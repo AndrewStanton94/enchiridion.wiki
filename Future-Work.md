@@ -105,3 +105,4 @@
     * Editing
     * Per plugin
     * Shortcut to a viewer that displays the current settings
+* Query Fragments: Group Fragments matching criteria into a new Fragment. This would be a way of saving searches
