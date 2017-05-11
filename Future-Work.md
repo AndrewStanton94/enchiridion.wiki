@@ -12,9 +12,14 @@
         * Controversial
         * Active
     * Overlap
-        * Have both worked on (Creating or reviewing)
-        * In the same organisations
-        * Same themes, topics keywords (Stated interests && from own content)
+        * Have both worked on same Fragment (Creating or reviewing)
+        * Person is in the same organisations
+        * User has same themes, topics keywords (Stated interests && from own content)
+
+* Symbols to show document properties
+    * Indication of dataTypes
+    * Public or shared with user | group user is in
+* Users have achievements. Could be useful or a gimmick
 
 * User config page
     * Personal keyboard shortcuts
